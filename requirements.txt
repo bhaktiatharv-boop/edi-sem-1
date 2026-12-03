@@ -1,0 +1,7 @@
+﻿pandas`r`nscikit-learn`r`nstreamlit`r`n
+pandas
+scikit-learn
+streamlit
+folium
+streamlit-folium
+joblib
