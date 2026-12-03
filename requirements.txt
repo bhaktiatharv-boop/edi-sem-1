@@ -1,5 +1,4 @@
-﻿pandas`r`nscikit-learn`r`nstreamlit`r`n
-pandas
+﻿pandas
 scikit-learn
 streamlit
 folium
