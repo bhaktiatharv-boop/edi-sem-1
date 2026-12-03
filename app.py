@@ -202,7 +202,7 @@ col_map, col_table = st.columns([1.3, 1])
 
 with col_map:
     st.subheader(f"Predicted Lot Status at ETA (+{arrival_mins} mins)")
-    m = folium.Map(location=[52.4862, -1.8904], zoom_start=13, tiles="CartoDB dark_matter")
+    m = folium.Map(location=[52.4862, -1.8904], zoom_start=13, tiles="OpenStreetMap")
 
     for _, row in forecast_df.iterrows():
         occ = row["Predicted_Occupancy_%"]
